@@ -18,7 +18,7 @@ Now you can start testing with `Run` button.
 
 ### Keyboard Layout
 
-<img width="1235" height="371" alt="keyboard-layout(3)" src="https://github.com/user-attachments/assets/02e62839-cc09-4f92-ad1f-4de497e17322" />
+<img width="1235" alt="keyboard-layout" src="https://github.com/user-attachments/assets/02e62839-cc09-4f92-ad1f-4de497e17322" />
 
 In RED are the keys that are used for launchpad buttons (1-8, Q-I, A-L, Z-M).
 
