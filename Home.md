@@ -1,3 +1,3 @@
-Welcome to the Launkey wiki!
+# Welcome to the Launkey wiki
 
-Select topic on the right.
+**Select topic on the right.**
