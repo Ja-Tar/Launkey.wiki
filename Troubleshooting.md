@@ -1,6 +1,3 @@
-> [!WARNING]
-> Wiki is under construction!
-
 # Windows
 
 ## Launchpad connection issues ("Launchpad not found" error)
