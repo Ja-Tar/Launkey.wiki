@@ -21,7 +21,7 @@ Root is needed for `keyboard` library (used for shortcuts).
 ## Launchpad connection issues ("Launchpad not found" error)
 
 1. Run app in terminal and see if any errors appear.
-    ```terminal
+    ```console
     [user@linux dir]$ sudo launkey
     pygame 2.6.1 (SDL 2.28.4, Python 3.13.7)
     Hello from the pygame community. https://www.pygame.org/contribute.html
