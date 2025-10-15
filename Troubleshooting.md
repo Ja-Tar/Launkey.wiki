@@ -26,11 +26,14 @@ Root is needed for `keyboard` library (used for shortcuts).
     pygame 2.6.1 (SDL 2.28.4, Python 3.13.7)
     Hello from the pygame community. https://www.pygame.org/contribute.html
     Importing templates...
-    ALSA lib conf.c:4555:(snd_config_update_r) Cannot access file /usr/local/share/ alsa/alsa.conf
-    ALSA lib seq.c:935:(snd_seq_open_noupdate) Unknown SEQ default
     ```
 
 ### ALSA conf error
+
+```console
+ALSA lib conf.c:4555:(snd_config_update_r) Cannot access file /usr/local/share/ alsa/alsa.conf
+ALSA lib seq.c:935:(snd_seq_open_noupdate) Unknown SEQ default
+```
 
 If `pygame` can't find `alsa.conf` file, midi integration stops working.
 
